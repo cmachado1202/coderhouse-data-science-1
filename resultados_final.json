@@ -1,0 +1,16 @@
+{
+  "selected_model": "Bosque aleatorio",
+  "train_rows": 27126,
+  "validation_rows": 9042,
+  "test_rows": 9043,
+  "test_prevalence": 0.31582439455932765,
+  "test_metrics": {
+    "AP": 0.35470405506814406,
+    "ROC_AUC": 0.5512620435276099,
+    "Accuracy_0.5": 0.6210328430830476,
+    "F1_0.5": 0.3393098129940235,
+    "Precision_top20": 0.3786622443338861,
+    "Recall_top20": 0.23984593837535015,
+    "Lift_top20": 1.1989645222378615
+  }
+}

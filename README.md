@@ -26,3 +26,11 @@ Se presentan asociaciones descriptivas. La muestra corresponde a una institució
 Moro, S., Rita, P. y Cortez, P. (2014). **Bank Marketing** [Dataset]. UCI Machine Learning Repository. https://doi.org/10.24432/C5K306 — https://archive.ics.uci.edu/dataset/222/bank+marketing.
 
 Fuente del paquete original: https://archive.ics.uci.edu/static/public/222/bank+marketing.zip. Licencia CC BY 4.0, con atribución. La base `bank_saneado.csv` es una transformación documentada del original, no una fuente independiente. No se usa `bank-additional-full.csv`.
+
+## Proyecto final (7/12/2026)
+
+Abrir `DataScience1_Final_CarolinaMachado.ipynb`. Instalar `pip install -r requirements-final.txt`. Incluye salidas y cuatro figuras embebidas. Carga el mismo CSV original comprimido. Usa corte por orden temporal 60/20/20, tres modelos y selección solo en validación; excluye información de la campaña actual. `resultados_final.json` contiene resultados reales regenerables.
+
+Se ejecutaron las ocho celdas de código en orden en un intérprete IPython limpio y se validó el formato con nbformat. El entorno de preparación no permite abrir sockets de kernel Jupyter; la ejecución se realizó en proceso, con captura de tablas, Markdown y gráficos. El notebook usa código Python estándar, sin dependencias del ejecutor de preparación.
+
+En test, el bosque seleccionado obtuvo ROC AUC 0,5513 y lift en el quintil superior 1,199. La discriminación es limitada y el cambio de prevalencia entre períodos es considerable. Se informa este límite sin presentar una mejora retrospectiva como impacto causal o despliegue aprobado. La consigna permite continuar el dataset de checkpoints o elegir otro; aquí se preservó la continuidad del análisis UCI.
